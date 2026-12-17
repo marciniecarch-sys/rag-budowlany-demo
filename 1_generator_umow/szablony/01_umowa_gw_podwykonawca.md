@@ -1,4 +1,4 @@
-# UMOWA O ROBOTY BUDOWLANE
+﻿# UMOWA O ROBOTY BUDOWLANE
 # nr {{NUMER_UMOWY}}
 
 zawarta w dniu **{{DATA_ZAWARCIA}}** w **{{MIASTO_ZAWARCIA}}**, pomiędzy:
@@ -337,6 +337,145 @@ zwaną dalej **"Podwykonawcą"** lub **"Wykonawcą"**,
 {{STANOWISKO_PODWYKONAWCY}}
 
 [Pieczęć {{NAZWA_PODWYKONAWCY}}]
+
+---
+
+## 🎯 Lista pułapek w tym wzorcu
+
+Pułapek łącznie: **19**. Każda pułapka to klauzula ryzykowna dla jednej ze stron umowy (głównie Podwykonawcy), która może nie być oczywista przy pierwszym czytaniu.
+
+### Pułapka 1 — Iluzoryczne przedłużenie terminu z powodu mrozu
+- **Lokalizacja:** § 2 ust. 6 (lit. a-c)
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Przedłużenie terminu z przyczyn atmosferycznych przysługuje wyłącznie przy **łącznym** (kumulatywnym) spełnieniu trzech warunków: temperatury poniżej progu granicznego przez 3 kolejne doby, opadów powyżej progu mm/dobę oraz wiatru > X km/h przez 6h dziennie przy pracach na wysokości powyżej 10 m. Dodatkowo powiadomienie Zamawiającego w krótkim terminie pod rygorem utraty prawa.
+- **Konsekwencja:** W praktyce te trzy warunki nigdy nie występują równocześnie — klauzula jest martwa, ale pozornie daje Podwykonawcy ochronę. Ryzyko pogodowe w całości na Podwykonawcy, mimo wyraźnej klauzuli „automatycznego przedłużenia".
+- **Podstawa prawna oceny:** KC art. 471 (odpowiedzialność za niewykonanie zobowiązania — ryzyko wykonawcy); KC art. 353¹ (nadużycie swobody umów przez iluzoryczność klauzuli).
+
+### Pułapka 2 — Kaskada zależności przy odbiorze
+- **Lokalizacja:** § 2 ust. 7
+- **Kategoria:** 🟡 UKRYTE / WIELOKROKOWE
+- **Opis:** Data zakończenia robót uzależniona jest od terminowego podpisania przez Zamawiającego protokołu przekazania placu budowy, protokołów odbiorów częściowych i dostarczenia dokumentacji wejściowej. Przedłużenie terminu działa tylko „z zastrzeżeniem § 11 ust. 3", który zawiesza prawo do odstąpienia, ale nie neutralizuje w pełni ryzyka kar.
+- **Konsekwencja:** Podwykonawca musi udokumentować opóźnienie Zamawiającego dla każdej z trzech czynności osobno. W praktyce przy sporze o milestones Zamawiający może zasłaniać się tym, że tylko jedno z trzech opóźnień było „istotne" — kaskada utrudnia dowód.
+- **Podstawa prawna oceny:** brak przepisu wprost — asymetria dowodowa w ramach swobody umów (KC art. 353¹).
+
+### Pułapka 3 — Waloryzacja tylko jako prawo renegocjacji
+- **Lokalizacja:** § 3 ust. 4-5
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Klauzule waloryzacyjne dla stali zbrojeniowej i oleju napędowego/energii elektrycznej nie dają **automatycznej** korekty ceny — jedynie prawo do „renegocjacji" lub „wystąpienia z wnioskiem o korektę". Brak mechanizmu arbitrażu i brak terminu, w którym Zamawiający musi odpowiedzieć na wniosek.
+- **Konsekwencja:** Przy skoku cen stali o 30% Podwykonawca ma prawo tylko „usiąść do stołu" — Zamawiający może odmówić bez sankcji. De facto ryzyko inflacji na materiały pozostaje po stronie Podwykonawcy, mimo pozornej klauzuli waloryzacyjnej.
+- **Podstawa prawna oceny:** KC art. 357¹ (rebus sic stantibus — nadzwyczajna zmiana stosunków) jako droga ratunkowa, ale wymaga procesu sądowego.
+
+### Pułapka 4 — Weryfikacja faktury zawiesza bieg terminu płatności
+- **Lokalizacja:** § 4 ust. 2-3
+- **Kategoria:** 🟢 TERMINOWE
+- **Opis:** Termin płatności (np. 30 dni) biegnie **dopiero po zakończeniu procesu weryfikacji** faktury przez Zamawiającego. Sam proces weryfikacji nie ma górnego limitu czasowego — Zamawiający może przeciągać go dowolnie długo.
+- **Konsekwencja:** Mechanizm obchodzi 60-dniowy limit z ustawy o przeciwdziałaniu nadmiernym opóźnieniom. W praktyce rzeczywisty termin płatności wydłuża się do 60-90 dni bez odsetek, co uderza w płynność Podwykonawcy.
+- **Podstawa prawna oceny:** Ustawa z 8.03.2013 o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych art. 8 (max termin płatności 60 dni) — klauzula jest próbą obejścia przepisu bezwzględnie obowiązującego.
+
+### Pułapka 5 — Kaucja gwarancyjna 70/30 z długim przetrzymaniem
+- **Lokalizacja:** § 4 ust. 4-5
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Z każdej faktury Zamawiający potrąca X% kaucji gwarancyjnej. Zwolnienie: 70% po odbiorze końcowym bez zastrzeżeń, ale **pozostałe 30% dopiero po upływie okresu gwarancji** (często 36-60 miesięcy) i pod warunkiem braku roszczeń.
+- **Konsekwencja:** Podwykonawca kredytuje Zamawiającego 30% zabezpieczenia przez kilka lat. Przy wartości kontraktu 5 mln zł to 150 000 zł zamrożonych środków. Jeśli Zamawiający zgłosi jakiekolwiek roszczenie gwarancyjne — 30% może przepaść w całości.
+- **Podstawa prawna oceny:** brak zakazu wprost — asymetria kapitałowa w ramach KC art. 353¹; brak równoważnika w postaci odsetek od zamrożonych środków.
+
+### Pułapka 6 — Jednostronne potrącenie kar przez Zamawiającego
+- **Lokalizacja:** § 4 ust. 7
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Zamawiający ma prawo potrącić z wynagrodzenia Podwykonawcy wszelkie należności (kary umowne, koszty usunięcia wad, wykonanie zastępcze) **bez konieczności uzyskania odrębnej zgody Podwykonawcy**. Zgoda jest udzielona generalnie w momencie podpisania umowy.
+- **Konsekwencja:** Zamawiający może jednostronnie „zjeść" fakturę Podwykonawcy, a ten musi dochodzić zwrotu na drodze sądowej. Odwraca ciężar — to Podwykonawca inicjuje spór o zasadność potrącenia.
+- **Podstawa prawna oceny:** KC art. 498 (potrącenie wymaga wymagalności i jednorodności roszczeń) — klauzula modyfikuje normalny tryb potrącenia na niekorzyść Podwykonawcy.
+
+### Pułapka 7 — Automatyczna konwersja gwarancji bankowej na kaucję gotówkową
+- **Lokalizacja:** § 5 ust. 4
+- **Kategoria:** 🟡 UKRYTE / WIELOKROKOWE
+- **Opis:** Jeśli Podwykonawca nie przedłuży gwarancji bankowej/ubezpieczeniowej z odpowiednim wyprzedzeniem, Zamawiający automatycznie potrąca równowartość zabezpieczenia z najbliższej faktury jako kaucję gotówkową.
+- **Konsekwencja:** Jedno zapomnienie administracyjne = utrata płynności. Podwykonawca traci środki z faktury, a zabezpieczenie zamienia się z instrumentu bankowego na gotówkę w rękach Zamawiającego, znacznie trudniejszą do odzyskania.
+- **Podstawa prawna oceny:** brak przepisu wprost — asymetria w ramach KC art. 353¹; wymuszenie pośrednie pod presją likwidacyjną.
+
+### Pułapka 8 — Kary liczone od wartości brutto
+- **Lokalizacja:** § 6 ust. 1 (lit. a-e)
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Wszystkie kary umowne (opóźnienie, usuwanie wad, odstąpienie) naliczane są od **wynagrodzenia brutto**, czyli z VAT-em. Podwykonawca płaci karę od kwoty, której część (23%) jest tylko przepływem podatkowym do urzędu skarbowego.
+- **Konsekwencja:** Przy karze 0,1% dziennie od 5 000 000 zł brutto = 5 000 zł/dzień zamiast 4 065 zł gdyby była od netto. W skali 30 dni opóźnienia różnica wynosi 28 050 zł — czysty zysk Zamawiającego kosztem Podwykonawcy.
+- **Podstawa prawna oceny:** KC art. 484 § 2 (podstawa do miarkowania kary rażąco wygórowanej); linia orzecznicza SN za podstawą netto, ale klauzula umowna wiąże do czasu miarkowania przez sąd.
+
+### Pułapka 9 — Eskalacja kar po przekroczeniu progu + odstąpienie po limicie
+- **Lokalizacja:** § 6 ust. 2
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Po przekroczeniu X dni opóźnienia stawka kary **podwyższa się** (np. z 0,1% do 0,3% dziennie). Po osiągnięciu limitu łącznego kar (np. 20% wartości brutto) Zamawiający nabywa prawo do odstąpienia od umowy, co automatycznie uruchamia dodatkową karę za odstąpienie z winy Podwykonawcy.
+- **Konsekwencja:** Efekt lawinowy — standardowe 30 dni opóźnienia może wygenerować kary rzędu 10-15% wartości brutto, a pozostałe 10 dni dociska do limitu i wywołuje odstąpienie + karę 10% dodatkowo.
+- **Podstawa prawna oceny:** KC art. 484 § 2 (miarkowanie); dopuszczalność eskalacji jest w orzecznictwie sporna, ale klauzula działa do wyroku.
+
+### Pułapka 10 — Kumulacja kar milestone + kara końcowa
+- **Lokalizacja:** § 6 ust. 3
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Kary za niedotrzymanie kamieni milowych (Załącznik nr 1) są **niezależne** od kary za opóźnienie końcowe (ust. 1 lit. a). Oznacza to, że Podwykonawca może zapłacić karę za milestone, a potem odrobić czas w kolejnych etapach — kara milestone nie podlega zaliczeniu.
+- **Konsekwencja:** Efekt „sticky penalty" — nawet przy terminowym odbiorze końcowym kary milestone pozostają należne. W praktyce Podwykonawca płaci za każdy milestone osobno, mimo że celem umowy jest terminowy odbiór całości.
+- **Podstawa prawna oceny:** KC art. 484 § 2 (miarkowanie); brak zasady proporcjonalności — kumulacja kar za te same opóźnienia (częściowe i końcowe) jest podstawą do żądania miarkowania.
+
+### Pułapka 11 — Odszkodowanie uzupełniające ponad karę umowną
+- **Lokalizacja:** § 6 ust. 4
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Zamawiający zastrzega sobie prawo dochodzenia odszkodowania **przewyższającego** wysokość kar umownych na zasadach ogólnych (KC art. 471 i nast.). Zasada wyłączności kary umownej (art. 484 § 1 zdanie pierwsze) zostaje zmodyfikowana na korzyść Zamawiającego.
+- **Konsekwencja:** Kara umowna przestaje być „sufitem" odpowiedzialności — jest tylko podłogą. Przy dużej szkodzie (np. kara umowna GW wobec Inwestora z umowy głównej) Podwykonawca płaci karę umowną + pełne odszkodowanie, co może wielokrotnie przewyższyć wartość kontraktu.
+- **Podstawa prawna oceny:** KC art. 484 § 1 zdanie drugie — dopuszcza wyraźne zastrzeżenie odszkodowania uzupełniającego; klauzula jest legalna, ale asymetryczna (Podwykonawca nie ma równoważnego uprawnienia wobec Zamawiającego).
+
+### Pułapka 12 — Milczące uznanie odbioru częściowego
+- **Lokalizacja:** § 7 ust. 5 (z wyjątkiem w ust. 6)
+- **Kategoria:** 🟢 TERMINOWE
+- **Opis:** Jeśli Zamawiający nie przystąpi do odbioru w terminie X dni od zgłoszenia i nie wskaże przyczyny, roboty uważa się za odebrane bez zastrzeżeń. Wyjątek dotyczy tylko odbioru końcowego i odbioru robót zanikających — dla odbiorów częściowych milczące uznanie działa.
+- **Konsekwencja:** Pozornie korzystne dla Podwykonawcy, ale w praktyce może zaszkodzić — przy milczącym odbiorze Podwykonawca traci możliwość udokumentowania stanu robót w protokole, co utrudnia dochodzenie wad spowodowanych przez Zamawiającego po odbiorze.
+- **Podstawa prawna oceny:** KC art. 647 (obowiązek odbioru); orzecznictwo SN akceptuje milczące uznanie w umowach B2B, ale wymaga wyraźnego zapisu — klauzula jest legalna, ale dwuznaczna w skutkach.
+
+### Pułapka 13 — Wyłączenie z gwarancji przy niskiej temperaturze
+- **Lokalizacja:** § 8 ust. 4 lit. c
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Gwarancja nie obejmuje robót wykonanych w warunkach temperatury otoczenia **poniżej progu granicznego** (np. 5°C), chyba że Podwykonawca uzyskał pisemną zgodę Zamawiającego i zastosował technologie ochronne.
+- **Konsekwencja:** Pułapka dowodowa — Podwykonawca realizuje roboty przez 12 miesięcy, a Zamawiający przy zgłoszeniu wady po 2 latach twierdzi, że „prawdopodobnie" wykonywano je w zimie poniżej progu. Ciężar dowodu temperatury w momencie konkretnego betonowania/tynkowania spada na Podwykonawcę (dokumentacja atmosferyczna).
+- **Podstawa prawna oceny:** brak przepisu wprost — asymetria dowodowa w ramach KC art. 353¹; wymóg dokumentowania warunków atmosferycznych nieproporcjonalny do praktyki budowlanej.
+
+### Pułapka 14 — Termin przepadku roszczeń gwarancyjnych
+- **Lokalizacja:** § 8 ust. 5
+- **Kategoria:** 🟢 TERMINOWE
+- **Opis:** Roszczenia z tytułu wad ujawnionych w okresie gwarancji muszą być zgłoszone pisemnie w terminie X dni od ich wykrycia przez Zamawiającego, **pod rygorem utraty prawa dochodzenia roszczeń**. Wymagana jest również dokumentacja fotograficzna.
+- **Konsekwencja:** W tym wzorcu klauzula działa na korzyść Podwykonawcy (ogranicza czas na zgłoszenia przez Zamawiającego). Jednak w kontekście rękojmi 5-letniej dla obiektów budowlanych może zostać uznana za obejście przepisu bezwzględnie obowiązującego.
+- **Podstawa prawna oceny:** KC art. 568 § 3 (rękojmia 5 lat dla budynków — termin bezwzględnie obowiązujący); KC art. 119 (zakaz skracania przedawnienia).
+
+### Pułapka 15 — Szeroki katalog podstaw odstąpienia Zamawiającego
+- **Lokalizacja:** § 11 ust. 1
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Zamawiający może odstąpić od umowy w przypadku: opóźnienia > X dni, „istotnego naruszenia", upadłości/likwidacji, zajęcia majątku, osiągnięcia limitu kar. Pojęcie „istotnego naruszenia" jest nieokreślone — otwiera furtkę do uznaniowego odstąpienia.
+- **Konsekwencja:** Podwykonawca ma **dwie** podstawy odstąpienia (ust. 2), Zamawiający — **pięć** szerokich. Asymetria uprawnień oznacza, że Podwykonawca realizuje umowę pod ciągłą groźbą jednostronnego zerwania, które uruchamia karę 10-20% wartości brutto.
+- **Podstawa prawna oceny:** KC art. 491 (ustawowe prawo odstąpienia wymaga wyznaczenia dodatkowego terminu) — klauzula „istotne naruszenie" może obchodzić wymóg wezwania; KC art. 353¹ (asymetria uprawnień stron).
+
+### Pułapka 16 — Cesja: milczenie Zamawiającego = zgoda
+- **Lokalizacja:** § 13 ust. 2 lit. c
+- **Kategoria:** 🟢 TERMINOWE
+- **Opis:** Przy wniosku o cesję wierzytelności: jeśli Zamawiający nie wyrazi sprzeciwu w terminie X dni, milczenie **poczytuje się za zgodę**. Jest to odwrotność standardu rynkowego (gdzie milczenie = brak zgody).
+- **Konsekwencja:** W tym wzorcu klauzula pozornie działa na korzyść Podwykonawcy (ułatwia faktoring). Jednak odwrócenie standardu może być kwestionowane przez bank/faktora, który wymaga wyraźnej pisemnej zgody — klauzula jest „pusta" wobec rzeczywistych praktyk finansowych.
+- **Podstawa prawna oceny:** KC art. 509 § 1 (wolność cesji z zastrzeżeniem umownego zakazu); brak przepisu wymuszającego pisemną zgodę.
+
+### Pułapka 17 — Pełna odpowiedzialność za szkody osób trzecich (w tym nieruchomości sąsiednich)
+- **Lokalizacja:** § 14 ust. 1
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Podwykonawca ponosi **pełną** odpowiedzialność za szkody wyrządzone osobom trzecim, w tym za szkody w mieniu **sąsiednich nieruchomości** (zalania, pęknięcia ścian, uszkodzenia instalacji), uszczerbki na zdrowiu osób w otoczeniu placu budowy oraz szkody majątkowe z niewłaściwego zabezpieczenia.
+- **Konsekwencja:** Zakres odpowiedzialności znacznie szerszy niż standardowa odpowiedzialność deliktowa (KC art. 415) — Podwykonawca odpowiada również za szkody, których źródłem jest projekt lub decyzje Zamawiającego, o ile nie udowodni ich. Suma ubezpieczenia OC (§ 9) może nie pokryć szkody w sąsiedniej nieruchomości (często przekracza polisę).
+- **Podstawa prawna oceny:** KC art. 415, 429, 435 (odpowiedzialność deliktowa i za podwykonawcę); klauzula rozszerza odpowiedzialność ponad standard, przerzucając również pośrednie ryzyko projektowe.
+
+### Pułapka 18 — Dodatkowa kara umowna za wypadek przy pracy
+- **Lokalizacja:** § 15 ust. 2
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** W razie wypadku przy pracy z winy Podwykonawcy — dodatkowa kara umowna w kwocie X zł, **niezależnie od innych roszczeń** (odszkodowania dla poszkodowanego, kar PIP, odpowiedzialności karnej osób kierujących robotami).
+- **Konsekwencja:** Podwykonawca płaci de facto trzykrotnie za jedno zdarzenie: (1) odszkodowanie dla poszkodowanego/ZUS, (2) grzywna PIP, (3) kara umowna Zamawiającemu, który nie poniósł bezpośredniej szkody. Kara pełni funkcję punitive damages, czego polskie prawo cywilne nie zna.
+- **Podstawa prawna oceny:** KC art. 483 § 1 (kara umowna za niewykonanie zobowiązania niepieniężnego — wypadek przy pracy nie jest naruszeniem zobowiązania umownego sensu stricto); KC art. 484 § 2 (miarkowanie przy braku szkody po stronie Zamawiającego).
+
+### Pułapka 19 — Rozbieżność hierarchii dokumentów: STWiOR vs Umowa
+- **Lokalizacja:** § 17 ust. 2
+- **Kategoria:** 🔵 SPRZECZNE WEWNĘTRZNE
+- **Opis:** Hierarchia dokumentów stanowi: w sprawach technicznych pierwszeństwo ma Załącznik nr 2 (STWiOR), w sprawach harmonogramu — Załącznik nr 1, w sprawach wynagrodzenia — Umowa. Gdy spór dotyczy jednocześnie zakresu technicznego i wynagrodzenia (np. standard wykończenia a cena ryczałtowa), klauzula tworzy nierozstrzygalny konflikt.
+- **Konsekwencja:** W praktyce Zamawiający wybiera reżim korzystniejszy w danej sytuacji — argumentuje techniką (STWiOR), gdy chce wymusić wyższy standard, a umową, gdy Podwykonawca chce dodatkowe wynagrodzenie za ten standard. Spór interpretacyjny trwa latami i blokuje płatności.
+- **Podstawa prawna oceny:** brak przepisu wprost — klasyczny „ambiguity clause"; KC art. 65 (wykładnia oświadczeń woli) — sąd rozstrzygnie zgodnie z celem umowy, ale do wyroku Podwykonawca ponosi ryzyko.
 
 ---
 

@@ -12,9 +12,9 @@ zwaną dalej **"Dostawcą"**,
 
 a
 
-**Budimar Konstrukcje S.A.** z siedzibą w Łodzi, przy ul. Przędzalnianej 112, 90-370 Łódź, wpisaną do rejestru przedsiębiorców KRS pod numerem 0000321987, NIP: 725-19-44-610, REGON: 100283741, kapitał zakładowy: 8 000 000 zł, reprezentowaną przez:
+**Budimar Konstrukcje S.A.** z siedzibą w Łodzi, przy ul. Przemysłowej 128, 90-001 Łódź, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000284561, NIP: 7251932846, REGON: 100284561, kapitał zakładowy: 12 000 000 zł (opłacony w całości), reprezentowaną przez:
 
-- Marcin Stolarczyk — Prezes Zarządu
+- Piotr Nowak — Prezes Zarządu
 - Jerzy Borecki — Dyrektor Operacyjny
 
 zwaną dalej **"Odbiorcą"** lub **"GW"**,
@@ -385,7 +385,7 @@ Anna Pałka-Drzewiecka — Dyrektor Handlowy
 **ODBIORCA (GW):**
 
 ......................................
-Marcin Stolarczyk — Prezes Zarządu
+Piotr Nowak — Prezes Zarządu
 
 ......................................
 Jerzy Borecki — Dyrektor Operacyjny

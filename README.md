@@ -159,7 +159,7 @@ Po uruchomieniu zadaj jedno z pytań z tabeli powyżej lub własne — RAG poka�
 Opcjonalnie: wygenerowanie PDF-ów z umów:
 
 ```bash
-python 4_md_to_pdf/convert.py --input 2_umowy_wygenerowane/ --output 2_umowy_wygenerowane_pdf/
+python 4_md_to_pdf/convert.py --input-dir 2_umowy_wygenerowane/ --output-dir 2_umowy_wygenerowane_pdf/
 ```
 
 ---
@@ -173,7 +173,7 @@ python 4_md_to_pdf/convert.py --input 2_umowy_wygenerowane/ --output 2_umowy_wyg
 | Embeddings | `sentence-transformers` + `BAAI/bge-m3` | multilingual, 1024 dim, dobry dla PL |
 | LLM (generation) | Anthropic Claude Sonnet 5.5 | duży kontekst, reasoning prawne |
 | CLI | `rich` | formatowanie odpowiedzi, kolory, tabele |
-| PDF out | `weasyprint` / `fpdf2` | konwersja MD → PDF z polskimi znakami |
+| PDF out | `fpdf2` | konwersja MD → PDF z polskimi znakami |
 | MD out | ręczne szablony + `jinja2`-like | 7 wzorców, losowanie wariantów |
 
 Pełna lista: [`3_rag_engine/requirements.txt`](3_rag_engine/requirements.txt).

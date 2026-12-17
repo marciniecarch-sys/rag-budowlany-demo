@@ -9,7 +9,7 @@
 
 zawarty pomiędzy:
 
-**Alfa Development spółka z ograniczoną odpowiedzialnością** z siedzibą w Warszawie, ul. Przykładowa 123, 00-001 Warszawa, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000000111, NIP: 5252000001, REGON: 360000001, kapitał zakładowy: 5 000 000,00 zł (opłacony w całości), reprezentowaną przez:
+**Alfa Development spółka z ograniczoną odpowiedzialnością** z siedzibą w Warszawie, ul. Przykładowa 123, 00-001 Warszawa, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000874321, NIP: 5252874321, REGON: 382874321, kapitał zakładowy: 5 000 000,00 zł (opłacony w całości), reprezentowaną przez:
 
 - Jan Kowalski — Prezes Zarządu
 - Anna Nowak — Członek Zarządu
@@ -18,9 +18,9 @@ zwaną dalej **"Inwestorem"** lub **"Zamawiającym"**,
 
 a
 
-**Budimar Konstrukcje Spółka Akcyjna** z siedzibą w Łodzi, ul. Fikcyjna 45, 90-001 Łódź, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000000222, NIP: 7250000002, REGON: 470000002, kapitał zakładowy: 12 000 000,00 zł (opłacony w całości), reprezentowaną przez:
+**Budimar Konstrukcje S.A.** z siedzibą w Łodzi, ul. Przemysłowa 128, 90-001 Łódź, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000284561, NIP: 7251932846, REGON: 100284561, kapitał zakładowy: 12 000 000,00 zł (opłacony w całości), reprezentowaną przez:
 
-- Piotr Zieliński — Prezes Zarządu
+- Piotr Nowak — Prezes Zarządu
 
 zwaną dalej **"Generalnym Wykonawcą"** lub **"GW"**,
 
@@ -430,7 +430,7 @@ Anna Nowak — Członek Zarządu
 **GENERALNY WYKONAWCA (Budimar Konstrukcje S.A.):**
 
 ......................................
-Piotr Zieliński — Prezes Zarządu
+Piotr Nowak — Prezes Zarządu
 
 [Pieczęć Budimar Konstrukcje S.A.]
 

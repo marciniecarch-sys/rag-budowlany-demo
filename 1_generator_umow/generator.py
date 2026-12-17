@@ -305,7 +305,7 @@ def zbuduj_kontekst_umowy(
     # Uprawnienia budowlane projektanta (fikcyjne)
     nr_uprawnien = (
         f"{rng.choice(['MAP', 'MAZ', 'PDK', 'POM', 'WMK'])}/"
-        f"{rng.randint(1, 999):03d}/{rng.randint(90, 23)}"
+        f"{rng.randint(1, 999):03d}/{rng.randint(10, 25)}"
     )
 
     # --- DATY ---

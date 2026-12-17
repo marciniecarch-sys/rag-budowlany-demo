@@ -3,7 +3,7 @@
 
 zawarta w dniu **15 lutego 2026 r.** w **Warszawie**, pomiędzy:
 
-**Alfa Development sp. z o.o.** z siedzibą w Warszawie, ul. Przykładowa 12, 00-001 Warszawa, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000111222, NIP: 5252000111, REGON: 361111222, kapitał zakładowy: 5 000 000 zł, reprezentowaną przez:
+**Alfa Development sp. z o.o.** z siedzibą w Warszawie, ul. Przykładowa 123, 00-001 Warszawa, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000874321, NIP: 5252874321, REGON: 382874321, kapitał zakładowy: 5 000 000,00 zł (opłacony w całości), reprezentowaną przez:
 
 - Jan Kowalski — Prezes Zarządu
 - Anna Nowak — Członek Zarządu

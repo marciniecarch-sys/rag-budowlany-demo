@@ -117,11 +117,11 @@ def _detect_typ_umowy(source_file: Path) -> str:
         mapa = {
             "01": "gw_podwykonawca",
             "02": "inwestor_gw",
-            "03": "projektant_inwestor",
-            "04": "dostawa_materialow",
-            "05": "najem_sprzetu",
-            "06": "nadzor_inwestorski",
-            "07": "aneks",
+            "03": "umowa_dodatkowa",
+            "04": "nadzor_inwestorski",
+            "05": "prace_projektowe",
+            "06": "konsorcjum",
+            "07": "dostawa_materialow",
         }
         return mapa.get(prefix, f"typ_{prefix}")
     return stem

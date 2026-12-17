@@ -1,4 +1,4 @@
-# UMOWA O GENERALNE WYKONAWSTWO
+﻿# UMOWA O GENERALNE WYKONAWSTWO
 # Kontrakt główny nr {{NUMER_UMOWY}}
 
 zawarta w dniu **{{DATA_ZAWARCIA}}** w **{{MIASTO_ZAWARCIA}}**, pomiędzy:
@@ -353,3 +353,118 @@ zwaną dalej **"Generalnym Wykonawcą"** lub **"GW"**,
 ---
 
 <sub>Umowa zawarta w {{MIASTO_ZAWARCIA}}, dnia {{DATA_ZAWARCIA}}. Egzemplarz nr {{NUMER_EGZEMPLARZA}}/{{LICZBA_EGZEMPLARZY}}.</sub>
+
+---
+
+## 🎯 Lista pułapek w tym wzorcu
+
+Pułapek łącznie: **15**. Umowa Inwestor ↔ GW jest wzorowana na FIDIC — pułapki to głównie klauzule które w oryginalnym FIDIC są neutralne, ale tutaj przerzucone asymetrycznie na stronę Wykonawcy.
+
+### Pułapka 1 — Różniące się warunki geotechniczne pod rygorem utraty
+- **Lokalizacja:** § 1 ust. 4
+- **Kategoria:** 🟢 TERMINOWE
+- **Opis:** GW ma prawo zgłosić roszczenie z tytułu różniących się warunków geotechnicznych wyłącznie po zgłoszeniu w terminie X dni od wykrycia. Brak zgłoszenia w tym krótkim terminie oznacza pełną utratę roszczenia, niezależnie od rzeczywistej skali problemu.
+- **Konsekwencja:** W praktyce — GW odkrywa odmienne warstwy gruntu podczas wykopów, ale nie zdąży z sformalizowanym Notice of Claim i ponosi pełen koszt dodatkowych robót ziemnych i konstrukcyjnych.
+- **Podstawa prawna oceny:** KC art. 119 (zakaz skracania terminów przedawnienia czynnością prawną) / FIDIC Red Book sub-clause 4.12 (Unforeseeable Physical Conditions)
+
+### Pułapka 2 — Concurrent delay bez rekompensaty kosztów ogólnych
+- **Lokalizacja:** § 2 ust. 4
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Przy opóźnieniu współbieżnym (wina Zamawiającego i GW jednocześnie) kara umowna nie jest naliczana, ale Zamawiający nie jest zobowiązany do rekompensaty kosztów ogólnych GW za ten okres. Asymetria: Zamawiający nie płaci kary, ale też nie zwraca GW rzeczywistych kosztów utrzymania placu.
+- **Konsekwencja:** GW ponosi koszty ogólne (dyrekcja budowy, zaplecze, sprzęt, nadzory) przez okres opóźnienia — często setki tysięcy zł — i nie ma prawa regresu, mimo że część winy leży po stronie Inwestora.
+- **Podstawa prawna oceny:** KC art. 471 (odpowiedzialność za szkodę) / FIDIC Red Book sub-clause 8.5 (apportionable delays)
+
+### Pułapka 3 — Dwa poziomy kar naliczane łącznie (kumulacja)
+- **Lokalizacja:** § 2 ust. 5 (w połączeniu z § 10 ust. 1 i ust. 3)
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Wyznaczone są dwa niezależne poziomy kar — za opóźnienie każdego z milestones M1-M6 oraz za opóźnienie odbioru końcowego M7. Umowa wprost stanowi, że kary te mogą być naliczane łącznie, bez wzajemnego rozliczenia.
+- **Konsekwencja:** GW spóźnia się o 20 dni z M2, ale nadrabia na późniejszych etapach i oddaje projekt w terminie — nadal płaci karę za M2 plus pełne kary za każdy inny spóźniony milestone, co może dać wielokrotność kary końcowej.
+- **Podstawa prawna oceny:** KC art. 484 § 2 (miarkowanie kary umownej) / FIDIC Red Book sub-clause 8.7
+
+### Pułapka 4 — Waloryzacja asymetryczna (tylko w górę)
+- **Lokalizacja:** § 3 ust. 5
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Formuła waloryzacji CPI działa wyłącznie przy wzroście indeksu — brak przewidzianego obniżenia wynagrodzenia w przypadku spadku CPI. Jednokierunkowa klauzula rebus sic stantibus przerzucająca całe ryzyko deflacji/stabilizacji na Inwestora, ale tylko pozornie.
+- **Konsekwencja:** W kontekście FIDIC klauzula wygląda na korzystną dla GW, ale w rzeczywistości GW płaci za nią ukrytą składkę w cenie bazowej (ryzyko inflacji już wliczone w ryczałt), więc Inwestor podwójnie się zabezpiecza.
+- **Podstawa prawna oceny:** KC art. 353¹ (zasada swobody umów i jej granice — nierównowaga) / KC art. 357¹ (rebus sic stantibus)
+
+### Pułapka 5 — Fluktuacje kursów tylko przy progu importu
+- **Lokalizacja:** § 3 ust. 6
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Renegocjacja z tytułu zmian kursu EUR/PLN możliwa wyłącznie jeśli import materiałów przekracza X% wartości kontraktu. Poniżej tego progu ryzyko kursowe w pełni ponosi GW.
+- **Konsekwencja:** Przy standardowej inwestycji z importem na poziomie 15-20% (stal, instalacje) i progu ustawionym np. na 25% — ryzyko kursowe spada w całości na GW mimo realnej ekspozycji walutowej.
+- **Podstawa prawna oceny:** KC art. 357¹ (rebus sic stantibus) / FIDIC Red Book sub-clause 13.8 (Adjustments for Changes in Cost)
+
+### Pułapka 6 — Milczące zatwierdzenie wyceny okresowej
+- **Lokalizacja:** § 4 ust. 2
+- **Kategoria:** 🟢 TERMINOWE
+- **Opis:** Brak odpowiedzi Inwestora w terminie na wycenę okresową GW oznacza milczące zatwierdzenie — poza wyceną końcową, która wymaga aktywnej akceptacji. Klauzula pozornie korzystna dla GW (szybka ścieżka płatności), ale w praktyce skraca termin reakcji na błędy własne.
+- **Konsekwencja:** Jeśli GW w pośpiechu wystawi wycenę z błędem obliczeniowym na własną niekorzyść (zaniżenie), a Inwestor milczy — wycena staje się ostateczna i GW traci dochodzenie różnicy.
+- **Podstawa prawna oceny:** KC art. 6 (ciężar dowodu) / FIDIC Red Book sub-clause 14.6 (Issue of Interim Payment Certificate)
+
+### Pułapka 7 — Joint-check / direct payment podwykonawcom
+- **Lokalizacja:** § 4 ust. 6
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Inwestor ma prawo wstrzymać płatność GW do wysokości zaległości wobec podwykonawców lub zapłacić podwykonawcom bezpośrednio z pominięciem GW. Prawo to działa na jednostronną ocenę Inwestora, bez wymogu wyroku sądu.
+- **Konsekwencja:** Jeden podwykonawca w sporze z GW (kwestionowana jakość, zatrzymana faktura) może zablokować cały miesięczny przepływ GW. Inwestor staje się jednocześnie dłużnikiem i sędzią.
+- **Podstawa prawna oceny:** KC art. 647¹ (solidarna odpowiedzialność inwestora za podwykonawców) / FIDIC Red Book sub-clause 4.5
+
+### Pułapka 8 — Jednostronne pobranie gwarancji przy braku przedłużenia
+- **Lokalizacja:** § 5 ust. 5
+- **Kategoria:** 🟡 UKRYTE
+- **Opis:** Jeśli gwarancja (Performance Bond, Advance Payment Guarantee, Retention Bond) wygaśnie bez przedłużenia co najmniej X dni przed terminem, Inwestor może jednostronnie pobrać pełną kwotę gwarancji oraz dokonać konwersji na zabezpieczenie gotówkowe potrącane z faktur. Pułapka uruchamia się tylko w konkretnym scenariuszu — przeoczonego terminu przedłużenia — ale wtedy kaskada jest natychmiastowa.
+- **Konsekwencja:** Bank nie przedłuża gwarancji (rutynowy wymóg nowego aneksu), GW nie reaguje w porę — Inwestor pobiera 5-10% wartości kontraktu w gotówce, bez żadnego naruszenia umowy przez GW.
+- **Podstawa prawna oceny:** KC art. 353¹ (nadmierna asymetria) / FIDIC Red Book sub-clause 4.2 (Performance Security)
+
+### Pułapka 9 — Variation Order wymuszony przez DAB
+- **Lokalizacja:** § 6 ust. 2 lit. d
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Przy braku porozumienia co do wyceny Variation Order Inwestor może wydać polecenie wykonania zmiany, a kwestia ceny trafia dopiero potem do Dispute Adjudication Board. GW musi wykonywać roboty bez uzgodnionej ceny.
+- **Konsekwencja:** GW finansuje z własnej kieszeni zmiany o wartości nawet kilku milionów zł, czekając na rozstrzygnięcie DAB (trwające miesiące). W tym czasie DAB może zasądzić stawkę niższą niż oferta GW — ryzyko w pełni po stronie Wykonawcy.
+- **Podstawa prawna oceny:** FIDIC Red Book sub-clause 13.3 (Variation Procedure) + sub-clause 20 (Claims, Disputes and Arbitration)
+
+### Pułapka 10 — Redukcja zakresu bez rekompensaty utraconego zysku
+- **Lokalizacja:** § 6 ust. 3
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Zmiany zmniejszające zakres nie uprawniają GW do rekompensaty utraconego zysku, z wyjątkiem redukcji przekraczającej określony próg procentowy wartości pierwotnej. Poniżej progu — Inwestor może swobodnie "ciąć" zakres bez konsekwencji.
+- **Konsekwencja:** Inwestor usuwa z zakresu prace wysokomarżowe (wykończenia, instalacje) o wartości 15% kontraktu i GW traci realny zysk, mimo że poniósł już koszty organizacji budowy, ofertowania i rezerwacji podwykonawców.
+- **Podstawa prawna oceny:** KC art. 471 (odpowiedzialność za nienależyte wykonanie) / FIDIC Red Book sub-clause 13.1 (Right to Vary)
+
+### Pułapka 11 — Notice of Claim pod rygorem utraty
+- **Lokalizacja:** § 7 ust. 1 lit. a
+- **Kategoria:** 🟢 TERMINOWE
+- **Opis:** GW zobowiązany jest powiadomić Inwestora o okolicznościach dających podstawę do roszczenia w terminie X dni od ich wystąpienia lub od dnia, w którym powinien je rozpoznać — pod rygorem całkowitej utraty prawa do roszczenia. Termin zawity, bez prolongaty, bez trybu "siły wyższej".
+- **Konsekwencja:** Najczęściej egzekwowana pułapka FIDIC w praktyce. GW, który nie prowadzi formalnego rejestru Notices w rytmie tygodniowym, traci roszczenia o setki tysięcy zł rocznie.
+- **Podstawa prawna oceny:** KC art. 119 (zakaz skracania terminów przedawnienia czynnością prawną) / FIDIC Red Book sub-clause 20.1 (Contractor's Claims) — w praktyce egzekwowane mimo polskiego art. 119
+
+### Pułapka 12 — Milczenie Inwestora = odmowa (odwrotność standardu)
+- **Lokalizacja:** § 7 ust. 1 lit. c
+- **Kategoria:** 🟢 TERMINOWE
+- **Opis:** Jeśli Inwestor nie wyda decyzji w sprawie roszczenia GW w umówionym terminie — milczenie oznacza odmowę. Odwrotność standardu polskiego prawa cywilnego, gdzie milczenie nie wywołuje skutków prawnych, a także odwrotność § 4 ust. 2 tej samej umowy (gdzie milczenie = zatwierdzenie).
+- **Konsekwencja:** Inwestor może "zamrozić" każde roszczenie GW — wystarczy nie odpisać. GW musi inicjować procedurę DAB (kosztowną, długotrwałą) dla każdego nawet drobnego claim.
+- **Podstawa prawna oceny:** FIDIC Red Book sub-clause 20.1 (odwrotność) / brak odpowiednika w KC
+
+### Pułapka 13 — Sticky penalty za milestones
+- **Lokalizacja:** § 10 ust. 3
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Kary za opóźnienie milestones M1-M6 nie są rekompensowane ani wyzerowane w przypadku wyrobienia opóźnienia na następnych etapach. Opóźnienie M2 pozostaje karą nawet jeśli projekt zakończy się w terminie dzięki przyspieszeniu na M5-M6.
+- **Konsekwencja:** GW, który optymalizuje harmonogram pod kątem terminu końcowego (jedyna rozsądna strategia), i tak płaci za przesunięcia wewnątrz. Odwraca logikę PERT/CPM, gdzie liczy się ścieżka krytyczna, nie poszczególne węzły.
+- **Podstawa prawna oceny:** KC art. 484 § 2 (miarkowanie kary umownej) / FIDIC Red Book sub-clause 8.7 (Delay Damages)
+
+### Pułapka 14 — Material Adverse Change jako podstawa odstąpienia
+- **Lokalizacja:** § 13 ust. 1 lit. e
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Inwestor może odstąpić od Umowy przy obniżeniu wskaźnika płynności GW poniżej umownego progu, obniżeniu ratingu, utracie kluczowych aktywów lub "istotnej negatywnej zmianie sytuacji finansowej". Katalog otwarty, ocena jednostronna Inwestora.
+- **Konsekwencja:** GW z chwilową dziurą w cashflow (np. duża inwestycja w sprzęt, opóźniona płatność od innego klienta) może stracić kontrakt mimo pełnej zdolności technicznej do realizacji. MAC to typowa klauzula bankowo-fuzjopochodna, nie powinna w ogóle być w umowie budowlanej.
+- **Podstawa prawna oceny:** KC art. 353¹ (nierównowaga, jednostronność kryteriów) / brak bezpośredniego odpowiednika FIDIC
+
+### Pułapka 15 — Franszyza z własnej kieszeni GW
+- **Lokalizacja:** § 14 ust. 5
+- **Kategoria:** 🟠 RYZYKOWNE ASYMETRYCZNE
+- **Opis:** Przy każdej szkodzie objętej polisami CAR/EAR/ALOP/OC franszyza do określonej kwoty (często 50-100 tys. zł na szkodę) płatna jest z własnej kieszeni GW, niezależnie od winy. Ubezpieczyciel pokrywa tylko nadwyżkę ponad franszyzę.
+- **Konsekwencja:** Na dużej inwestycji przez okres realizacji zdarza się 5-10 drobnych szkód (uszkodzenia sprzętu, wandalizm, drobne zalania) — GW płaci 250-1000 tys. zł z zysku, mimo że polisa formalnie "pokrywa" szkody.
+- **Podstawa prawna oceny:** KC art. 353¹ (dopuszczalne, ale praktycznie asymetryczne) / FIDIC Red Book sub-clause 18 (Insurance)
+
+---
+
+<sub>Fikcyjny wzorzec demonstracyjny — materiał do systemu RAG. Nie reprezentuje istniejących firm, osób ani lokalizacji. Nie służy jako podstawa do zawierania rzeczywistych umów.</sub>

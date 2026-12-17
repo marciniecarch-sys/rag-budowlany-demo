@@ -3,10 +3,9 @@
 
 zawarta w dniu **10 marca 2026 r.** w **Warszawie**, pomiędzy:
 
-**Budimar Konstrukcje S.A.** z siedzibą w Łodzi, ul. Przemysłowa 128, 92-402 Łódź, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000284561, NIP: 7251932846, REGON: 100284561, kapitał zakładowy 12 000 000 zł (opłacony w całości), reprezentowaną przez:
+**Budimar Konstrukcje S.A.** z siedzibą w Łodzi, ul. Przemysłowa 128, 90-001 Łódź, wpisaną do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS 0000284561, NIP: 7251932846, REGON: 100284561, kapitał zakładowy 12 000 000 zł (opłacony w całości), reprezentowaną przez:
 
-- Mariusza Kowalczyka — Prezesa Zarządu
-- Agnieszkę Lewandowską — Członka Zarządu
+- Piotra Nowaka — Prezesa Zarządu
 
 zwaną dalej **"Liderem Konsorcjum"** lub **"Liderem"**,
 
@@ -424,10 +423,7 @@ zwaną dalej **"Konsorcjantem 3"**,
 **LIDER KONSORCJUM (Budimar Konstrukcje S.A.):**
 
 ......................................
-Mariusz Kowalczyk — Prezes Zarządu
-
-......................................
-Agnieszka Lewandowska — Członek Zarządu
+Piotr Nowak — Prezes Zarządu
 
 [Pieczęć Budimar Konstrukcje S.A.]
 
