@@ -1,0 +1,13 @@
+# convert.py — zaleznosci (Python 3.10+)
+#
+# fpdf2 wybrany jako silnik PDF (pure Python, pelne UTF-8, osadzanie TTF).
+# Nie wymaga GTK/Cairo/Pango — dziala od razu na Windows bez dodatkowej konfiguracji.
+#
+# pdfplumber uzywany tylko do weryfikacji polskich znakow po konwersji
+# (zgodnie z globalna regula projektu w CLAUDE.md).
+#
+# markdown NIE jest tu wymagany — convert.py ma wlasny prosty parser MD
+# dostosowany do struktury umow (§ naglowki, listy, tabele, --- separatory).
+
+fpdf2>=2.7.8
+pdfplumber>=0.10.3

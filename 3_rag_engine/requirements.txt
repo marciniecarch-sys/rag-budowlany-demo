@@ -1,0 +1,17 @@
+# === Silnik RAG — umowy budowlane ===
+# Python 3.10+ zalecany.
+
+# Vector store (persistent, lokalny)
+chromadb>=0.5.0
+
+# Embeddings: BAAI/bge-m3 — multilingual, znakomity dla polskiego
+sentence-transformers>=3.0.0
+
+# LLM: Anthropic Claude API
+anthropic>=0.40.0
+
+# Konfiguracja + env
+python-dotenv>=1.0.0
+
+# CLI / konsola
+rich>=13.7.0

@@ -1,0 +1,187 @@
+/*
+ * style.css — dokumentacja stylu PDF (INFORMACYJNIE, nie uzywana przez convert.py).
+ *
+ * convert.py renderuje przez fpdf2 (pure Python, bez CSS). Ten plik opisuje
+ * zasady stylu, ktore skrypt implementuje w kodzie — zeby bylo w jednym miejscu
+ * udokumentowane JAK PDF ma wygladac. Trzymamy go tu takze dla ew. przyszlej
+ * migracji na weasyprint (wtedy: `pip install weasyprint` + podmiana rendererem).
+ */
+
+/* ============================================================== */
+/* ZMIENNE — tozsame z konfiguracja w convert.py                   */
+/* ============================================================== */
+:root {
+  --color-navy: #1e3a5f;           /* kolor tytulow i § naglowkow */
+  --color-gray: #6e6e6e;           /* header/stopka strony */
+  --color-black: #000000;          /* tekst podstawowy */
+  --color-light-gray: #c8c8c8;     /* linia pod tytulem, hrules */
+  --color-table-stripe: #f0f0f5;   /* naprzemienny fill tabeli */
+
+  --font-family: "DejaVu Sans", "Segoe UI", Arial, sans-serif;
+
+  --font-size-body: 10pt;
+  --font-size-h1: 14pt;            /* tytul umowy */
+  --font-size-h2: 11pt;            /* § naglowki */
+  --font-size-h3: 10.5pt;          /* podsekcje */
+  --font-size-meta: 9pt;
+  --font-size-header-footer: 8pt;
+
+  --line-height-body: 1.15;        /* interlinia 1,15 */
+
+  --margin-page: 20mm;             /* marginesy 2 cm */
+}
+
+/* ============================================================== */
+/* STRONY — marginesy, naglowek, stopka, numeracja                 */
+/* ============================================================== */
+@page {
+  size: A4;
+  margin: var(--margin-page);
+
+  @top-left {
+    content: string(firma-inwestor);
+    font-family: var(--font-family);
+    font-size: var(--font-size-header-footer);
+    color: var(--color-gray);
+  }
+  @top-right {
+    content: "Umowa nr " string(numer-umowy);
+    font-family: var(--font-family);
+    font-size: var(--font-size-header-footer);
+    color: var(--color-gray);
+  }
+  @bottom-center {
+    content: "Strona " counter(page) " z " counter(pages);
+    font-family: var(--font-family);
+    font-size: var(--font-size-header-footer);
+    color: var(--color-gray);
+  }
+}
+
+/* Strona pierwsza — bez naglowka (tytulowa) */
+@page :first {
+  @top-left { content: ""; }
+  @top-right { content: ""; }
+}
+
+/* ============================================================== */
+/* BODY                                                            */
+/* ============================================================== */
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  color: var(--color-black);
+  background: white;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* ============================================================== */
+/* HIERARCHIA NAGLOWKOW                                            */
+/* ============================================================== */
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: bold;
+  color: var(--color-navy);
+  text-align: center;
+  margin: 10mm 0 2mm 0;
+  string-set: tytul content();
+}
+
+/* Numer umowy (traktowany jako h2 bezposrednio po h1) */
+h1 + h2,
+h2.numer {
+  font-size: var(--font-size-h2);
+  text-align: center;
+  color: var(--color-navy);
+  string-set: numer-umowy content();
+  border-bottom: 0.5pt solid var(--color-navy);
+  padding-bottom: 3mm;
+  margin-bottom: 8mm;
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: bold;
+  color: var(--color-navy);
+  margin-top: 5mm;
+  margin-bottom: 2mm;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+  font-weight: bold;
+  color: var(--color-navy);
+  margin-top: 3mm;
+  margin-bottom: 1.5mm;
+  page-break-after: avoid;
+}
+
+/* ============================================================== */
+/* AKAPITY, LISTY                                                  */
+/* ============================================================== */
+p {
+  margin: 0 0 1.5mm 0;
+  text-align: justify;
+  orphans: 2;
+  widows: 2;
+}
+
+ul, ol {
+  margin: 0 0 2mm 5mm;
+  padding-left: 5mm;
+}
+
+li {
+  margin-bottom: 1mm;
+}
+
+/* ============================================================== */
+/* TABELE                                                          */
+/* ============================================================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2mm 0;
+  font-size: var(--font-size-body);
+  page-break-inside: avoid;
+}
+
+th, td {
+  border: 0.3pt solid var(--color-black);
+  padding: 1.5mm 2mm;
+  vertical-align: top;
+  text-align: left;
+}
+
+th {
+  font-weight: bold;
+  background: var(--color-table-stripe);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--color-table-stripe);
+}
+
+/* ============================================================== */
+/* INNE                                                            */
+/* ============================================================== */
+hr {
+  border: none;
+  border-top: 0.2pt solid var(--color-light-gray);
+  margin: 3mm 0;
+}
+
+strong, b { font-weight: bold; }
+em, i { font-style: italic; }
+
+/* Blok podpisu na koncu */
+.podpis {
+  margin-top: 8mm;
+  page-break-inside: avoid;
+}
+
+/* Sekcja meta (filtrowana przed renderowaniem) */
+.lista-pulapek { display: none; }
